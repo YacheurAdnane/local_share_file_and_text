@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments / editors / OS
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+*.swp
+.DS_Store
